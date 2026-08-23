@@ -137,7 +137,7 @@ export const featuredProjects = [
     description:
       "A full-stack MERN cap customization store with an interactive 3D GLB viewer so customers can design and preview caps before ordering, backed by Cloudinary asset management and a full admin CRUD panel.",
     image: asset("war5.png"),
-    video: asset("wardrovavid.mp4"),
+    video: "https://res.cloudinary.com/dbh8ioxbs/video/upload/v1787508640/wardrovavid.mp4",
   },
   {
     title: "FABSTITCH\nAI TAILORING\n& FABRIC MARKET",
@@ -145,7 +145,7 @@ export const featuredProjects = [
     description:
       "An all-in-one platform connecting customers, tailors, fabric vendors, and textile designers — with AI-powered body measurements, real-time chat, portfolio showcasing, and full order tracking. Built with React Native, Node.js, MongoDB, and FastAPI.",
     image: asset("fab4.jpeg"),
-    video: asset("fabvideo.mp4"),
+    video: "https://res.cloudinary.com/dbh8ioxbs/video/upload/v1787509013/fabvideo.mp4",
   },
   {
     title: "RESTAURANT\nORDERING &\nMENU PLATFORM",
@@ -153,7 +153,7 @@ export const featuredProjects = [
     description:
       "A full-stack restaurant ordering experience covering live menu browsing, cart management, and order tracking, paired with an admin dashboard for managing menu items and incoming orders in real time.",
     image: asset("res3.png"),
-    video: asset("restaurant-site.mp4"),
+    video: "https://res.cloudinary.com/dbh8ioxbs/video/upload/v1787509009/resturant-site.mp4",
   },
 ];
 
